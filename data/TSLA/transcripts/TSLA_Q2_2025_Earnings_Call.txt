@@ -1,0 +1,1094 @@
+Company: Tesla
+Quarter: Q2 2025
+Document: Earnings Call Transcript
+Section: Prepared Remarks + Q&A
+
+Good afternoon everyone and welcome to Tesla's second quarter 2025 Q&A webcast. My name is Travis Axarrod, head of
+4:56
+investor relations, and I'm joined today by Elon Musk, Babop Taneda, and a number of other executives. Our Q2 results were
+5:04
+announced at about 3 p.m. Central time in the update deck be published at the same link as this webcast. During this
+5:10
+call, we will discuss our business outlook and make forward-looking statements. These comments are based on our predictions and expectations as of
+5:17
+today. Actual events or results could differ materially due to a number of risks and uncertainties, including those
+5:24
+mentioned in our most recent filings with the SEC. During the question and answer portion of today's call, please
+5:29
+limit yourself to one question and one followup. Please use the raise hand button to join the question queue.
+5:36
+Before we jump into Q&A, Elon has some opening remarks. Elon. Uh, thanks Travis.
+5:41
+Uh, so we've had a very exciting quarter. uh the we're able to successfully launch robo taxi so
+5:48
+providing our first drives with no one in the driver's seat um uh with paying
+5:54
+customers in Austin um and as uh some may have noted we've already expanded
+5:59
+our service area in Austin um it's uh bigger and longer and um and it's it's
+6:07
+going to get even bigger and longer the we were expecting to um really
+6:14
+greatly increase the uh motion service area um to well in excess of what
+6:21
+competitors are doing. And uh that's hopefully in a week or so, couple weeks.
+6:26
+Yeah, couple weeks. A couple weeks or so. Um
+6:31
+and uh and and and then we're we're getting the regulatory permission uh to
+6:37
+launch in the Bay Area uh Nevada uh Arizona and a number and Florida and a
+6:44
+number of other places. So as as we uh get the approvals and we prove out
+6:49
+safety then we'll be uh launching autonomous ride hailing in most of the
+6:56
+country and I think we'll probably uh have autonomous ride hailing in probably
+7:03
+half half the population of the US by the end of the year. That's that's at least our goal subject to regulatory
+7:09
+approvals. Um I I I think we'll technically be able to do it. So
+7:15
+assuming we get regulatory approvals, it's probably addressing half the population of the US by the end of the
+7:21
+year. Um but we we are being very cautious. We don't want to take any chances
+7:28
+and so uh we're we're going to yeah go cautiously.
+7:34
+But uh it it the service areas and the number of vehicles in in operation will
+7:40
+increase at at a hyper exponential rate. Um
+7:46
+so um you know some other notable things Model Y in June became the bestselling
+7:53
+car in Turkey, Netherlands, Switzerland and Austria. Uh it is I believe the bestselling car of any kind in the world
+8:00
+still. um and um
+8:06
+autonomy is a is a big factor there. So even without even even absent even even without
+8:13
+supervised even even with just supervised self self-driving it's it's a huge uh selling point. Um and it's worth
+8:21
+noting that we do not actually yet have approval for supervised FSD uh in in
+8:28
+Europe where so our sales in Europe uh we think will improve significantly once
+8:35
+we are able to give customers the same experience that they have in the US.
+8:40
+This is this is I think a very important point to convey. Um and we've been
+8:46
+working with our main country regulator which is the Netherlands and uh I think we're close to getting
+8:53
+approval with the Netherlands then it's going to go to the EU quite a
+9:00
+you know Kafka-esque in fact Kafka had no idea that's something like EU could exist
+9:06
+beyond Kafka challenges with bureaucracy but it will we will get the approvals um
+9:11
+and I I think we'll uh you know some people in Europe will
+9:17
+have an experience similar to that of the US uh in most of Europe you know
+9:23
+this year hopefully at least partially uh in this quarter
+9:29
+um and then we also have some reg regulatory regulatory challenges in China which we're hoping to unblock
+9:35
+shortly uh where we because we also cannot provide uh supervised FSD in
+9:41
+China currently um Puerto Rico to unblock that soon. And that's also those that's another major it really is the
+9:47
+single biggest demand driver. Um and then within the US uh as as we
+9:54
+are get confident about uh safety in in different uh geographic areas the you
+10:03
+know we'll um uh loosen up on how
+10:08
+uh much somebody has to be laser focused have the eyes laser focused on the road. Um you know is that that's that's been a
+10:16
+common complaint. Um, in fact, it it does create an odd odd safety issue where people will sometimes disengage uh
+10:25
+autopilot uh then then do something, change the radio or maybe look at the phone, drive
+10:33
+with her knee, and then re-engage autopilot, which obviously is not is less safe than simply keeping autopilot
+10:38
+on. Uh so anyway, we're get that that that experience will will
+10:45
+improve in in the next several weeks. The the because of our focus on
+10:54
+with no one in the driver's seat, the production release of autopilot is
+11:00
+actually several months behind what people experience on a robo tax in Austin. Um so now now we have the the
+11:07
+robot tax that wasn't launched. We'll be provide adding back those elements uh so
+11:12
+that there will be a step change improvements in the uh the autopilot
+11:18
+experience for people outside of Boston. So this this is really
+11:24
+as you can tell this is very much sort of autonomy is is the story. um like we
+11:30
+need the we need the physical product without which you cannot have autonomy but once you have the physical product you need the the autonomy is what
+11:36
+amplifies the value to stratospheric levels
+11:42
+um we also launched the Tesla diner which has been a huge hit that actually got
+11:49
+worldwide attention which is unusual for a diner diners don't typically get uh you know
+11:56
+headline news around Um, but this is a pretty special diner and if you're in the LA area, it's worth
+12:04
+visiting. It's sort of a shiny beacon of hope in
+12:10
+in an otherwise sort of bleak urban landscape, frankly. So, really quite quite a lovely
+12:16
+experience. Great job by the Tesla team there. Um,
+12:22
+on the full self-driving front, continue talking about that. um we have um we're continuing to make
+12:30
+uh significant improvements just with the software. So uh the
+12:36
+we're expecting to increase the parameter count
+12:41
+actually at this point uh to I think we think we can probably
+12:48
+10x the almost 10x the power parameter. Yeah, roughly roughly 10x the parameter
+12:53
+count. So um this is this is actually a very tricky
+12:58
+thing to do. Um because you if you as you increase the parameter count you get you get choked
+13:04
+on memory bandwidth. Uh but we currently think we can 10x the parameter count uh
+13:13
+from what people are currently experiencing. That's so not not just a 4x actually 10x
+13:19
+increase in parameter count. Um and um
+13:27
+yeah so so a lot of improvement on the existing hardware to to happen.
+13:33
+Uh energy is growing really well despite headwinds from tariffs and spare
+13:40
+supply chain challenges. Um the mega pack is expanding capacity
+13:45
+quickly and uh and we have upgrades to the mega pack that will make it even better and we had record power wall
+13:53
+deployments again in Q2. So I I think battery batteries are going to just
+14:00
+going to be a massive thing. Uh that the scale of batteries battery
+14:06
+demand is I think not that many people appreciate just how gigantic the scale
+14:12
+of battery demand is. The way the way to think about it is that the US sustained power output for
+14:20
+the US grid um is around 1 terowatt but average usage is less than half a
+14:27
+terowatt. Uh if you add batteries to the mix you can run the power plants 24/7 at full
+14:36
+capacity thus doubling more than doubling the energy output per year of the United
+14:42
+States just with batteries. But that's again
+14:49
+um big deal. It's a really big deal. Optimus uh
+14:56
+so we're evolving to opt Optimus design and really getting Optimus to the point
+15:02
+where it is a phenomenal design.
+15:08
+So Optimus version two right now sort of two and a half. Optimus 3 is uh
+15:15
+is an exquisite design in my opinion and um will be an incred as I've said many
+15:22
+times before I predict it will be the biggest product ever. Um it's a very
+15:28
+hard problem to solve. You have to design every part of it from physics first
+15:34
+principles. There's nothing that's off the shelf that actually works. So, you're going to design every motor,
+15:40
+gearbox, power electronics, control electronics,
+15:45
+sensors, the mechanical elements. Um, we also got to train Optimus
+15:53
+to you use its limbs and it sensors with a neural net.
+16:00
+But we'll be applying the same techniques that we've applied for a car
+16:05
+which is essentially a four-wheel robot and Optimus is a robot with arms and
+16:11
+legs. So the the same principles that apply to optimizing AI inference are the car apply to
+16:19
+Optimus because they're both really robots in different forms. Um and and Tesla it it is important to
+16:27
+note that Tesla is by far the best in the world at real world AI.
+16:33
+Like like a clear proof point for that would be if you compare it say Tesla to Whimo. Whimo's got you know the car is
+16:40
+bested with god knows how many sensors. Uh and yet isn't Google good at AI? Yes.
+16:46
+But they're not good at real world AI. Thus far they have Tesla is actually
+16:52
+much better than Google by far than any much better than anyone at real world AI
+16:58
+and and I and by far Tesla has the the best inference efficiency.
+17:04
+uh like I think a key figure of merit for AI is what is the intelligence per
+17:10
+gigabyte and people talk about parameters blah blah blah but I think let's talk about
+17:16
+stop talking about parameters and talk about gigabytes because with the parameters you can have four bit
+17:21
+parameters 8 bit parameters 16 bit parameters but the actual constraints in the hardware are how many gigabytes of
+17:28
+RAM and how many gigabytes per second can you transfer from RAM therefore it is not a parameter constraint Right.
+17:34
+There's it is a there's a bite constraint and uh Tesla has the highest
+17:42
+intelligence density of any AI by far
+17:47
+and I have a lot of insight into this with with XAI. XAI is you know Grock is
+17:52
+the smartest AI overall but it's a you know Gro 4 is a giant beast
+17:59
+there at the terabyte level. Um and uh so it's kind of a important to
+18:09
+note Tesla has the best intelligence density and intelligence density will be a very big deal in the future. It is now
+18:18
+um so with with Optimus 3
+18:25
+which is really the right design. It's like it doesn't have at this point there's no no significant significant
+18:31
+flaws with the Optimus 3 design. Um but it we we are going to retool a bunch
+18:38
+of things. So it's it'll probably be
+18:43
+prototypes of Optimus 3 into this year and then scale production next year.
+18:49
+Going to try to scale Optimus production as fast as it's humanly possible to to do so. Trying to get to a million units
+18:55
+a year. as quickly as possible.
+19:04
+We think we can get there in less than five years. That's my sort of I guess um
+19:11
+that that's a reasonable aspiration is a million units a year
+19:18
+five years. It seems like an achievable target. Um
+19:28
+so in in conclusion uh so far 2025 has been very exciting year a lot of major
+19:34
+milestones uh we've made clear pro demonstrable progress in autonomy that's a lot of
+19:41
+nerves said we would not achieve but it's worth noting that the
+19:46
+we have done what we said we were going to do doesn't mean we're always on time But we get it done.
+19:54
+And on the series are sitting there with egg on their face.
+20:00
+So great great great progress by the Tesla team. Um,
+20:11
+yeah, I do think if Tesla continues to execute well with vehicle autonomy
+20:17
+and and humanoid robot autonomy, it it will be the most valuable company in the
+20:24
+world. It's a lot of execution between here and there. It doesn't just happen.
+20:29
+But robot, we execute very well. Um,
+20:37
+I think Tesla has a shot at being the most valuable company in the world.
+20:46
+Obviously, I'm extremely optimistic about future of the company. Um,
+20:52
+best way to predict the future is to make it happen and we're making it happen here with Tesla team. So, I'd
+20:57
+just like to say thanks to all of our supporters and I think we've got yeah an incredibly exciting future.
+21:04
+Great. Thank you very much, Elon and Fed has remarks as well. Travis, as Elon mentioned, Q2 was an
+21:12
+interesting quarter in a few respects. We started ramping up the production of the new Model Y at all our factories. We
+21:19
+rolled out our robot taxi service in Austin and delivered a car completely autonomously from directly from the
+21:26
+factory to the customer's home. It is a seminal point to get to this
+21:34
+thing. I mean, it took a lot of effort and I really want to thank everybody at
+21:39
+Tesla to make this happen. It wasn't an easy thing to do, but we did it. It took
+21:45
+time, but we've just begun the next phase for the company. The one big bill has a lot of changes
+21:52
+that would affect our business in the near term. The first among those changes is the repeal of the IRA EV credit of
+21:59
+7,500 by the end of this quarter. Given the abrupt change, we have limited supply of vehicles in the US this
+22:06
+quarter as we have already within lead times to order parts to build cars.
+22:11
+We've rolled out all our planned incentives already and we'll start paying them back as we start to sell. If
+22:18
+you're in the US and looking to buy a car, place your order now as we may not be able to guarantee delivery for orders
+22:25
+placed in the later part of August and beyond. The will also made changes to certain emission standards by reducing
+22:32
+the amount of penalty to zero. This in turn will have an impact on the new
+22:37
+sales of regulatory credits to other OEMs and in turn will lead to lower revenues.
+22:44
+While we've never planned our business around such sales, it will nonetheless impact our total revenues going forward.
+22:53
+On the automotive product portfolio, the entire lineup is updated globally. We seeing an increase in the number of test
+23:00
+drives. We started the production of the lower cost model as planned in the first
+23:05
+half of 25. However, given our focus on building and delivering as many vehicles
+23:10
+as possible in the US before the EV credit expires and the additional complexity of ramping a new product, the
+23:18
+ramp will happen next quarter slower than initially expected.
+23:23
+One thing which is grossly under appreciated and Elon talked about it is that all our vehicles in the lineup are
+23:30
+capable of a ton. This is by far the biggest differentiator between us and the competition.
+23:36
+Our vehicles stop safety standard as is but with FSD they are and will continue
+23:43
+to set a new standard for safety within vehicular transportation. We published
+23:48
+our uh vehicle safety report earlier today. And you can see a car on FSD is
+23:55
+10x safer than the car not on FSD. We've started seeing an uptick in FSD
+24:01
+adoption in North America in recent months which is a very promising trend. And just to give you perspective, you
+24:08
+know, since the launch of uh since we've went moved to version 12 of FSD, we've
+24:15
+seen the adaption rates really increase. We've started seeing the on the
+24:22
+automotive revenue uh front uh despite reduction in regulator revenue and the
+24:29
+auto the total automotive revenue increased by 19% sequentially even
+24:35
+though total deliveries only improved 14%. This was primarily due to an improved as
+24:41
+ASPS because of the new model Y. This helped in improving margin sequentially as well along with improved mix and
+24:48
+higher cost fixed cost absorption despite an increase in cost from tariffs.
+24:55
+We started seeing the impact of tariffs in our P&L. Sequentially the cost of tariffs increased around 300 million
+25:02
+with approximately 2/3 of that impact in automotive and rest in energy. However,
+25:08
+given the latency in manufacturing and sales, the full impacts will come through in the following quarters and so
+25:15
+costs will increase in the near term. While we're doing our best to manage these impacts, we are in an
+25:22
+unpredictable environment on the tariff front. The margins for the energy generation
+25:28
+and storage businesses improved sequentially while deployment reduced primarily due to the rampoff power
+25:35
+deployments at higher margins. We were able to achieve our highest gross profit for the business yet.
+25:43
+Note that the overall deployments will continue to vary quarter to quarter. I think Elon covered this that you know
+25:50
+industrial storage will make a difference in this drive towards AI and data center growth. The energy
+25:56
+requirements are increasing at a rapid scale as application as AI applications
+26:01
+are very energy hungry. The quickest path to scale up energy is deploying
+26:07
+storage. This is something that our customers have started realizing and despite this business having the largest
+26:14
+impacts from tariffs, we're seeing customers willing to accept some of the tariff impacts.
+26:20
+The big bill has certain adverse impacts even for the energy business most notably on the
+26:28
+residential storage business due to the early expiration of consumer credits by
+26:33
+the end of this year. The challenges of the storage business therefore remain both from the build and
+26:40
+from the terrace and we're doing our best to try and manage through this but it will we will see shifts in demand and
+26:47
+profitability. The margins for our service and other businesses improved sequentially
+26:54
+primarily due to higher profits from supercharging and improvement in insurance and service center profitability.
+27:01
+Operating expenses also grew sequentially as we continued our investment in AI projects including
+27:09
+additional expenses related to employee related cost including higher stockbased
+27:14
+compensation and depreciation for AI compute. Our operating expenses
+27:19
+especially R&D related spend will continue to grow. We believe even in the current environment
+27:26
+it is the right strategy to keep making investments in these areas to position us for the long term.
+27:34
+Other income grew sequentially primarily from the marktomarket adjustment on Bitcoin holdings which was 284 million
+27:42
+gained in Q2 while being 125 million loss in Q1. Just want to remind people
+27:48
+that this would keep creating volatility based on the Bitcoin price.
+27:55
+While other while operating cash flows increased sequentially, so did our capex
+28:01
+resulting in 146 million of free cash flow. We continue to make investments in
+28:07
+various aspects of manufacturing like the cyber cap, semi lines and other manufacturing spend and the expansion of
+28:14
+our AI initiatives. Our latest expectation for the year in terms of
+28:19
+capex is in excess of 9 billion. To summarize, we have near-term
+28:25
+challenges in our business due to the negative impacts of the bill and tariffs. However, the investments that
+28:31
+we have made for AI robotics and our lead in energy sets us up for a bright
+28:37
+future. I would like to thank the whole Tesla team, our customers, our investors
+28:43
+and supporters for their continued belief in us. Great. Thank you very much, Beth. Uh so
+28:50
+now we're going to move on to say.com questions. The first question is, can you give us some insight how robo taxis
+28:56
+have been performing so far and what rate you expect to expand in terms of vehicles, geoence, cities, and
+29:02
+supervisors? Mhm. Yeah, Robot Xia has been doing great so
+29:07
+far in Austin. Customers really love the experience. Um, like super smooth, uh, very safe and
+29:14
+like just a great experience overall. Uh, and we already did a first wave of expansion in Austin and we'll continue
+29:20
+to expand in Austin uh, to probably more than 10x our current operating region.
+29:26
+We're also testing in a lot of other cities as Elon mentioned. Um the next thing to expand would be in the San
+29:32
+Francisco Bay area. Uh we are working with the government to get approval here. Uh and in the meanwhile launch the
+29:38
+service with the person in the driver's seat just to expedite and while we wait for regulatory approval. Uh we're also
+29:46
+testing a lot of other cities in the US uh including Florida, Nevada etc.
+29:54
+Great. Uh thank you very much Shook. Um the next question is what are the key technical and regulatory hurdles still
+30:01
+remaining for unsupervised FSD to be available for personal use? Can you provide a timeline?
+30:12
+We're certainly getting there. Um I think it's it'll be available for
+30:19
+supervised personal use uh by the end of this year in certain geographies. uh
+30:25
+we're just being very careful about it. So, okay. This is not something which we want to
+30:30
+rush. No, we want to make sure that everything is safe before we mating or available
+30:36
+broadly. Yeah, we're just being extremely paranoid. Yes. Um but I I would be I'm I'm
+30:41
+confident that by the end of this year within um a number of cities in the US
+30:46
+we will it'll be available to u end users like
+30:54
+Yeah. Yeah. And for what I suppose is the same AI hardware in the Austin robot taxi
+30:59
+vehicles as some customer vehicles and we did deliver a car autonomously from the factory to a customer.
+31:05
+Yes. uh and every Tesla manufacturer in the US and in Europe autonomously drives
+31:11
+itself from the end of line to the loading docks and it so it's just a software update.
+31:17
+Yeah, I think we'll be we'll end up delivering cars in the greater ro area
+31:24
+and the Bay Area by default from the factory by the end of this year. like a car will deliver itself to your to where
+31:31
+you are unless you say you don't want that. That would be super cool. Yeah.
+31:37
+Great. Thank you guys. Uh the next question is what specific factory tasks is Optimus currently performing and what
+31:44
+is the expected timeline for scaling production to enable external sales? How does Tesla envision Optimus contributing
+31:50
+to revenue the next two to three years? Uh yeah so
+31:58
+the Optimus Optimus 3 design as I mentioned earlier is I think finally the right design. There'll be further optimizations but there are no I think
+32:04
+no fundamental changes to that are needed for the Optimus 3 design. It has all the degrees of freedom that you
+32:10
+really want um or need. Uh so it's you
+32:16
+know we'll have prototypes of that in I don't know 3 or 3 months and it saw to a
+32:21
+production we'll certainly start production on that in the beginning of next year the
+32:28
+production ramp it's difficult it's always difficult to predict uh the esc of production ramp um when something has
+32:36
+got an entire when everything is new because the rate of production will move
+32:41
+as fast as the least lucky key and least competent uh element of the entire
+32:46
+supply chain as well as internal processes. So the more new stuff that is
+32:52
+in in a product, the slower the the ramp could be because of unexpected u supply
+32:58
+chain interruptions or mistakes made internally. um it's much easier to
+33:03
+predict um sort of the the the end of the of the scope or or late in the scope
+33:11
+than the beginning of the scope and the beginning of the scope of of the production ramp is in any case not
+33:17
+really material for purposes. Um the uh the beginning of the scope the you're
+33:24
+usually not usually you always negative post margin then you're debugging a lot of issues.
+33:31
+So, um, that's why like it's it's I I feel like
+33:36
+fairly confident in predicting things or at least medium confident in predicting where we are in five years, but I it's
+33:44
+hard to predict where we are in a year or two years. Um
+33:49
+so that's why I think five years I think we could be at the uh
+33:58
+let me put this I'll be surprised if at the end of 5 years you know 60 months from now if we are not roughly making
+34:05
+100,000 Optimus robots a month in 60 months I would be shocked.
+34:14
+All right. Thank you very much. Next question is, can you provide an update on the development and production
+34:20
+timeline for Tesla's more affordable models? How will these models balance cost reduction profitability and what
+34:26
+impact do you expect on demand in the current economic climate? Well, I I think by did a good job of
+34:31
+answering this question in his opening remarks. As we said, we started production in June and we're ramping, you know, quality builds and things
+34:37
+around the quarter. And given that that we started in North America and that you know that um our goal is to maximize
+34:44
+production with IRA cliff ending in Q3 we're going to keep pushing hard on our current models to avoid complexity.
+34:50
+Unfortunately once that rolls away we'll be running with new more affordable models available for everyone in Q4. Um
+34:57
+and you know the goal with those products was not to negatively impact revenue or or gross margin but just to
+35:03
+make a a car that everyone loves and wants at a more affordable price.
+35:09
+Great. Thank you Larsson. Uh the next question is can you talk about the benefits of Tesla investing in XAI?
+35:17
+This is not the forum to discuss this topic. I mean if if there is something
+35:23
+which we need to discuss, we'll discuss it separately. I think obviously you know we're a
+35:29
+publicly traded company. Shareholders are welcome to put forward any shareholder proposals that they'd like.
+35:35
+I recently encourage that. Um and uh and then have shareholders vote and we'll
+35:42
+act in accordance with the shareholder wishes. Great. Thank you very much. The next
+35:48
+question is can you tell us a little bit more about what goes on in the Tesla design studio?
+35:56
+Do you want me to take that one? Um we kind of generally say that um what
+36:01
+happens in the studio stays in the studio. um and that you know earnings calls are not the place to disclose new
+36:08
+product stuff but we're you know working to make sure that we have an exciting future for for Tesla and our in the
+36:15
+product lineup. Yeah, there's a lot of exciting things happening in the design studio. It's
+36:21
+it's not like static. Um, and really what's going to happen over the next uh
+36:26
+several years is a fundamental transformation of the company from a pre- autonomy world to a post autonomy
+36:36
+and uh I'm working on a new master plan to articulate that
+36:44
+as a team and uh you know there there there will there will be you know some teething pains as
+36:51
+you as you transition from a pre pre- autonomy to a post autonomy world. But I
+36:56
+think the the future vision for Tesla is incredibly exciting uh and will profoundly change the world
+37:02
+in a good way. This may sound like sort of plan for
+37:09
+whatever but I I think if well let's just say if we execute on that plan effectively which is you have to
+37:15
+actually do that um Tesla will be the most valuable company in the world by far.
+37:22
+Great. Thank you. The next question uh is actually a duplicate on unsupervised FSD for customer vehicles. So we'll skip
+37:28
+that. Uh after that is are there any news for hardware 3 users getting
+37:34
+retrofits or upgrades? Will they get hardware 4 or some future version of hardware 5?
+37:41
+I mean what we want to do is we want to get unsupervised done on hardware 4
+37:46
+first. Once it's done, then we will go back and look at what we need to do with the hardware three cars. I mean the like
+37:53
+I said the focus is first to get unsupervised out and then we'll go back and see what more work we need to do.
+38:03
+Great. The next qu question is can you give an update on dojo and could XAI be
+38:08
+a customer for dojo? Um, Dojo 2,
+38:16
+um, we expect to have Dojo 2 operating in scale sometime next year. Um,
+38:24
+with scale being in somewhere around 100K H100 equivalents.
+38:30
+Um, and, um,
+38:35
+and then AI5, which is really it's spectacular. I don't use those words
+38:41
+lightly. spectacular trip. Uh the AI5 chip will be hopefully be in volume
+38:48
+production around the end of next year that has a lot of potential.
+38:54
+Um I think you know thinking about Dojo 3 and the AI6 inference chip um
+39:04
+it seems like intuitively we want to try to find convergence there where it's
+39:11
+basically the same chip. um that is used where we where you use say
+39:17
+two of them in a car or an Optimus uh and and maybe a larger number on a on
+39:24
+a board like I don't know of 512 on a board or something like that if you want
+39:30
+high bandwidth communication between the chips at a force serve
+39:37
+doing it burn surviving that sort of seems like intuitively the sensible way to
+39:46
+Great. Um, the next uh set of questions uh have all actually been covered. So,
+39:52
+we'll we'll end with uh how will the BBV elimination of tax credits for solar
+39:57
+projects affect your sales pipeline for me? Yeah, our our sales pipeline is is quite
+40:03
+diversified across customers and market segments. So, we aren't heavily weighted in mega packs that are paired with
+40:09
+solar. And as we talked about in the opening remarks, we're seeing storage quickly being recognized for its ability
+40:14
+to unlock grid efficiency and how quickly it can be deployed to help the grid.
+40:19
+Uh, additionally, although the recent bill was not favorable towards solar, we believe solar projects will still get built because the energy is necessary,
+40:27
+the projects are welldeveloped and they're ready for execution and there's really no alternatives in the near term
+40:33
+given gas turbine lead time and pricing. We also continue to see growth in the data center segment and in standalone
+40:40
+storage projects providing capacity to the grid in several markets across the US.
+40:45
+U overall we're forecasting a very strong second half of the year as we increase deployments.
+40:51
+Uh and lastly we we continue to invest heavily in US manufacturing to mitigate policy and tariff impacts expecting our
+40:57
+first LFP cell manufacturing facility to be online by the end of the year and launching our third mega factory near
+41:03
+Houston in 2026. Great. Thank you, Mike. Uh, we will now
+41:09
+be moving to analyst questions. Uh, the first question comes from Emanuel Rosner at Wolf Research. Emanuel, uh, please
+41:16
+feel free to unmute yourself whenever you're ready. Great. Thank you so much. Can you hear
+41:22
+me? Yep. Uh, thanks. Um, so Elan, um, are you
+41:28
+able to share any KPIs with us in terms of, uh, the robo taxi business? um how
+41:34
+many vehicles are you operating uh miles driven autonomously or the number of
+41:39
+safety critical intervention? Um just curious you know how the roll out is it generally is going in and any sort of
+41:45
+like targets that you could share uh more broadly.
+41:51
+Sure. Do you want to Yeah, we have uh you know more than 7,000 miles operating in uh Austin area.
+41:58
+It's uh you know just because service is new we have um handful of vehicles uh
+42:03
+right now but then we are trying to expand the service uh in terms of both the area and also the number of vehicles
+42:08
+both in Austin and other locations. Uh so far you know the uh there's like no
+42:14
+notable seafritical incidents there. You know sometimes we have our own u restrictions as to for example we
+42:21
+restrict our speed limit to 40 m per hour roads um and when the vehicle wants
+42:26
+to go on like higher speed roads we can stop the vehicle but those are out of convenience opposed to uh safety
+42:31
+critical nature. Um so for the service has been really well received uh and we continue to expand on it.
+42:40
+Great. And then yeah, longer term, from an economics
+42:45
+point of view, longer term, you've previously talked about working to drive down the cost per mile on robo taxis,
+42:52
+maybe towards 30 or 40 cents per mile over time. Uh, now that your service is
+42:57
+live, how should we think about the main milestones to getting there?
+43:03
+Yeah. Well, the the the cyber cab is which is really
+43:08
+optimized for autonomy. Um that that I think is got uh it's
+43:16
+probably sub 30 cent per mile potential over time, maybe 25.
+43:22
+Um, you know, it's it's really you like if you design a car from
+43:28
+scratch to to be um a costoptimized
+43:34
+robotic taxi like Cybercap, um, you know, you're like, for example,
+43:40
+we're not trying to make it, you know, corner like a like incredibly well like a Model 3 would, you know, or Model S or
+43:47
+even Model Y. like it's got Mar, you know, model all all of our all of
+43:53
+our cars that are driven by people are super fun to drive. They've got incredible acceleration. Uh, you know, the incredible cornering capability. Um,
+44:01
+but I don't we we're confident that very few people in a cyber cap want to be
+44:07
+huddling around. Um, so, you know, so we we've reduced the the top end speed,
+44:14
+which means we can use more efficient tires. uh we don't need as much acceleration.
+44:19
+We don't need as much um you know fake brakes to sort of want stopping
+44:26
+distance, but we we're not expecting it to be heavily used. It's it's a gentle ride essentially if you you design it
+44:32
+for a gentle ride and and then you uh you have a a much more optimiz
+44:40
+optimized design point. Um so that that's why it seems probably we could achieve that especially if optim Optimus
+44:47
+is you know serving you cleaning up the car and doing maintenance and stuff. Um
+44:56
+and um you you know doing auto automatic charging. Uh so I think it's going to
+45:03
+the actual cost per mile of cyber cap will be be very low.
+45:09
+The cost per mile of our existing fleet will be higher but still very competitive.
+45:16
+So you know maybe some number of 50 cents in just scarcity.
+45:22
+Um yeah so so this really uh Taylor's road
+45:29
+taxi will go from tiny to gigantic in terms of operations
+45:35
+um in pretty short period of time. Like my guess is there's it has a material
+45:41
+impact on our financials around the end of next year.
+45:48
+Great. Thank you very much. Uh the next question comes from Adam at Morgan Stanley. Adam, please unmute yourself.
+45:56
+Uh great. Hello everybody. U so Elon, as Tesla moves into this next phase of
+46:02
+physical AI, autonomous humanoids, robo taxes, etc. world changing
+46:09
+civilizational species changing technology with dual purpose. Are you
+46:14
+comfortable moving Tesla in this direction while only having a 13% stake
+46:20
+in the economy, sorry, in the company? Is that sustainable? Or does do you
+46:26
+still insist that something needs to happen given, you know, your current lack of control and the types of
+46:31
+technologies you're getting into? Yeah, that that that is a a major
+46:37
+concern for me as I've mentioned in the past and I hope that is addressed at the upcoming shareholders meeting. Um but uh
+46:44
+yeah, it is a big deal like you know I want to find I've got like so little control that I can easily be ousted by
+46:51
+activist shareholders after having bolted you know these this army of humanoid robots. Um, I think that as
+46:59
+I've mentioned before, I think my control over Tesla should be it enough
+47:04
+to ensure that it goes in a good direction, but not so much control that I can't be thrown out if I go crazy.
+47:13
+Okay, Elon, D, you're not going to go crazy. We we we trust you. Um, well, you can stay a little crazy. A
+47:21
+little crazy is okay. Uh Elon though um we understand the the board of directors
+47:27
+of a major US investment bank recently tooured optimist production. That's I
+47:33
+don't know if you want to confirm that or not. It's just what we heard. That's cool. Um but when do you think others
+47:39
+will be able to get a firsthand view of uh optimists like that? Uh, and is the
+47:45
+second half of this year too soon to have an AI day? Because it seems like everybody else in the world's doing it
+47:51
+and this talent war is getting freaking crazy. And um I I know I know you've
+47:57
+mentioned for recruiting purposes. Uh this is a very important thing that you've done. I think people have have
+48:03
+you have have copied you on this and I'm wondering if this is if this year's too early for that. Thanks Elen.
+48:10
+Yeah, it's a bit of a tough thing because like when we're doing AI day, we find that some of our competitors have literally done a frame by frame
+48:17
+examination of our slides and everything we say and then copy us. Um, so you
+48:23
+know, I say like how what's the trade-off? We it does help with
+48:28
+recruiting, but then competitors look very closely and copy us. Um,
+48:37
+I mean that said, we should probably I mean I guess we could consider the shareholder
+48:43
+meeting to be sort of an we can do we can maybe go into depth some some amount
+48:48
+of depth at the annual shareholder meeting um with respect to Optimus and
+48:55
+AI and um sort of our chip chip stuff perhaps Um
+49:03
+yeah, uh Tesla is also really underrated in terms of AI chip design, um as well as AI software. Um
+49:12
+so like there's still not a chip that we would that that exists that we would
+49:17
+prefer to put in our car that is an any chip that that we would prefer to put in
+49:23
+the car over our own. And even though it's been now out for several years, um,
+49:30
+and we're confident that the AI chip will be a profound game changer.
+49:38
+In fact, it it's so it's so powerful that we'll have to nerf it for to some
+49:43
+degree for markets outside of the US because it it blows way past the export restrictions. So unless export
+49:50
+restrictions change, we actually will have to nerf our AI5 ship, which is kind of weird. Hopefully those hopefully we
+49:57
+keep, you know, raising the bar on export restrictions, otherwise it gets a bit silly. Um,
+50:04
+but we'll have a bunch of Optimus robots on stage uh at the shareholder meeting.
+50:11
+Um, the Optimus lab is cool to see. It looks like it basically looks like the set of Westworld.
+50:18
+Um, you could robots in various stages. Some of them, you know, in various
+50:24
+stages of repair like I don't know some some combination of like the tattooing
+50:30
+junkyard and the and Westworld is what it looks like. It's very cool.
+50:35
+And Optimus is walking around the office here in Palo Alto. So just 24/7 is just
+50:43
+walking around like small and we so optimist like you know the
+50:50
+Tesla diner serving popcorn. Yeah. So it's we'll go from a world
+50:56
+where robots are rare to where they're so common that you don't even look up.
+51:03
+Great. Thank you so much. Uh the next question comes from Edison at Deutsche Bank.
+51:09
+Please unmute yourself.
+51:16
+Edison, please go ahead and unmute yourself.
+51:23
+Right. While Edison figures that out, we will go to the next question, which is going to come from Dan Levi at uh
+51:29
+Barclays. Um Dan, please go ahead and unmute yourself.
+51:35
+Great. Uh thank you. Uh Yan, you've talked about the opportunity to put uh
+51:41
+non-Teslaowned vehicles into the robo taxi network. Just talk about the gating
+51:47
+factors to enabling that and what timeline we should expect on personally owned vehicles in the robo taxi network.
+51:57
+Uh I we haven't really thought hard about that. Um like we need to make sure it works when the vehicles are fully
+52:04
+under our control. Um and uh yeah, it's kind of one step at a time here. We
+52:10
+don't want to jump the gun. Um as I said, we're being paranoid about safety. So
+52:16
+um so it's like but I I I guess uh
+52:24
+I guess it like next year is I'd say confidently next year. I'm not sure when next year, but confidently next year
+52:32
+people would be able to add or subtract their car to the Tesla fleet. I mean, one thing to keep in mind is
+52:38
+that we will have some criteria because like even when you put your car in a
+52:43
+Uber or lift fleet, they go through a whole checklist process of making sure things are working.
+52:49
+It's like an Airbnb or Yes. Yeah. So, we will do something like that
+52:54
+kind of process. Yes. because we want like Elon said we are we
+52:59
+want to be parallel about security I mean assets small things like tread on
+53:05
+the tire can have an impact on safety so that's why we would want to do some
+53:10
+proper validation before we let other cars come in
+53:17
+Dan you have a follow-up yes thank you um could you just unpack the different costs associated with
+53:24
+scaling the robo taxi business and how you think about funding those costs. Are
+53:30
+the cash flows in the auto business sufficient to fund it? And if not, what other funding sources do you think you'd
+53:37
+use? You know, would you just fund it off the balance sheet?
+53:42
+Great. Well, as soon as there is a clear cash flow stream associated with any any
+53:48
+product, uh you can debinance it
+53:56
+and in the interim I mean in the interim like we will use our balance sheet but like once we get
+54:03
+to a certain scale in terms of recurring revenues like Elon said we could get
+54:08
+into a easily a kind of transaction to try and get funding.
+54:18
+Great. Uh thanks so much and we will now move on to Mark um from Goldman Sachs.
+54:24
+Uh Mark, please uh feel free to unmute yourself. Uh yes, uh good afternoon. Thank you
+54:31
+very much for taking the questions. With the FSD trials that Tesla has been offering to consumers and the attention
+54:37
+on self-driving more generally, are you able to comment more specifically on what you're seeing with FSD subscription
+54:42
+trends and take rates uh and help us better understand how large FSD revenue may be currently.
+54:49
+So we've definitely like I I mentioned it my in my opening remarks uh since
+54:55
+we've launched version 12 of FSD in North America we've definitely seen a
+55:01
+marked improvement in the f FSD adaption and the other thing which we had also
+55:07
+done last year is we did bring down the pricing and we've made uh subscription
+55:12
+much more affordable so we have seen uh you know 45% increase since that time.
+55:22
+So, which is an encouraging trend. But honestly, we we've just started the
+55:28
+story around explaining the benefits of FSD. We like I said before, we released
+55:34
+our vehicle safety report. Even if you don't believe in this uh anything else,
+55:40
+a car on FSD being 10x safer should be a motivator. Plus, the other thing is
+55:47
+people don't realize even at $99 a month. It's like you're getting a
+55:52
+personal show for for almost $3.33 a day. And this is by far the biggest game
+55:59
+changer, which I know we've been talking about it because part of it is we live
+56:05
+and breathe it, but I feel most people still don't know. Yeah. But the vast majority of people
+56:11
+don't know it exists and it's still like half of Tesla owners who could use it
+56:18
+haven't tried it even once. They don't actually realize. Obviously, this is something we want to educate them on.
+56:25
+So, we've got to, you know, when they come in for service, uh, we'll reach out to them, send them like videos of how to
+56:32
+make it work. Um, and, uh, most it's so
+56:37
+it's such a shocking thing. They don't they don't think a car is capable of this. So, you have to you have to show
+56:42
+them and and and get them comfortable with turning it on and off. It's so trivial, but it's you know, it's like
+56:49
+saying you've got a a cat that can sing a dance, but it just looks like a normal cat and you're like, you know, until you
+56:55
+see the cat sing a dance and talk, you're like, you assume it's just a cat. That's that's Tesla FD. Yes,
+57:02
+our car is intelligent. And so what we're going to do to Elon's point like we've been giving people free
+57:11
+time to try and try FSD but we'll start giving more prompts to say okay this
+57:18
+particular drive try FSD so that I mean because it's literally seeing is
+57:24
+believing like Elon said it's think of it like a cat it looks like a normal cat but this cat can sing in ants. Yeah.
+57:31
+Same thing on that. Great. Yeah. And that 25% comment was
+57:37
+25% increase in the penetration rate since we've seen the release of of B12 and B13 hit in North America. Great.
+57:44
+Thank you. Uh Mark, did you have a follow-up question? Yeah, thanks Travis. Uh Tesla has historically said it would use pricing
+57:50
+as one tool to help drive auto vehicle growth as long as free cash flow stayed positive given the ability to monetize
+57:56
+products like FSD. I'm curious how you're thinking about pricing from here as a potential tool to drive increased
+58:02
+volumes uh given where you stand with FSD as well as the fact that the IRA purchase tax credits are poised to go
+58:08
+away in the US starting in the fourth quarter. Uh so so should we expect more meaningful price reductions given that
+58:14
+monetization potential or do you envision price reductions being more limited uh compared to cost downs given
+58:20
+where free cash flow now stands? Thanks. Well, we're we're in this like weird
+58:26
+transition period um where we will lose a lot of incentives in the US. A lot of incentives actually in many other parts
+58:31
+of the world um but we'll lose them in the US. Um and uh but we'll still at the
+58:37
+relative early stages of autonomy. Um on the other hand, autonomy is most
+58:43
+advanced and most available from a regulatory standpoint in the US. So, uh,
+58:50
+I mean, does that mean like we could have a few rough quarters? Yeah, we probably could have a few rough
+58:55
+quarters. Um, I'm not saying we will, but we could. um Q, you know, Q4, Q1,
+59:04
+maybe Q2, but once you get to autonomy at scale in the second half of half of next year, certainly by the end of next
+59:11
+year, I think the I would be surprised if if Tesla's economics um are not uh
+59:18
+very compelling. Great. The next question is going to
+59:24
+come from uh Will from Truist. Uh Will, please uh feel free to unmute yourself when you're ready.
+59:31
+Great. Thanks so much for taking my questions. Um uh first um I'd like to
+59:36
+ask for a little bit more detail about the lower cost model that you talked about having I think started uh
+59:44
+production in the first half but you said we'll ramp later. At the last analyst days as I recall uh you talked
+59:51
+about some aspects of this like two twothirds or threequarters reduction in
+59:56
+silk and carbide and not using rare earths in the um in the motor and
+1:00:02
+perhaps other cost downs. You also had this unboxed architecture that I think you said would not be part of this sort
+1:00:08
+of interim uh approach. Can you update us on what we should expect this thing to actually look like?
+1:00:15
+Well, we won't get into the looks because a model white
+1:00:21
+lift the cat out of the bag there. Dancing cat that can sing and dance. But he can he can talk and sing and dance
+1:00:26
+though. That's the cool part. Um uh yeah, I mean the the the fundamentally the biggest obstacle
+1:00:32
+remains that people just don't have some people don't the the desire to buy the car is very high. Just people don't have
+1:00:39
+enough money in in their bank account to buy it. Literally that is the issue. not not a lack of desire but a lack of
+1:00:45
+ability. So the more affordable we can make the car the better. Um, I think
+1:00:51
+it's it's going to be it will be a very big deal when people can uh release their car to the fleet and have it earn
+1:00:57
+money for them, which I like I said, I'm think I feel confident in saying that'll happen next year in the US at least. And
+1:01:04
+in in the US where we're where legally allowed, you know, appropriate disclaimers. Um,
+1:01:11
+and uh, and that'll make the affordability dramatically greater. Just like, you know, you could you if
+1:01:17
+you have an Airbnb and and you can rent out your your home when you're not there or rent out a a guest room or guest
+1:01:23
+house or something like that, your the affordability of your home is much greater.
+1:01:29
+Okay. Um, trying another uh another topic then. Can you know we we see all
+1:01:35
+these wonderful developments at XAI like Grock and um you know obviously Tesla's
+1:01:42
+trying to do quite a bit in AI. Elon, how do you manage the division of
+1:01:48
+efforts and recruiting and talent and capital um between these two that that
+1:01:56
+seem like there's a very high potential that they could in fact compete?
+1:02:02
+Well, well, they are doing different things here. Um, so um,
+1:02:08
+you know, the XI is doing like, you know, terabyte
+1:02:13
+scale, uh, models and multi-terab scale models. Um, you
+1:02:21
+know, Tesla's 100 times smaller models. So one's real world AI and one's kind of
+1:02:29
+uh I guess uh artificial super intelligence type thing. Um the I mean
+1:02:37
+really kind of the the genesis for XIO was that there there were certain people who simply would not join Tesla AI
+1:02:43
+engineers because they wanted to work on ASI. They would join Tesla. Um and I was
+1:02:49
+like well maybe they'll join a new company. Um and uh now I think the Tesla problem is
+1:02:55
+extremely important but not everyone agrees with me on that and so rather than have them join you know OpenAI or
+1:03:02
+Google or whatever some other company it's like as well have them
+1:03:08
+create a company in that regard which is like which AAI
+1:03:13
+um so that's uh you know um and and you
+1:03:19
+know people can make it make a decision Do they want to work on
+1:03:24
+like super intelligence at data center or real world AI kind of they're both
+1:03:30
+compelling problems but some people want to work on one and some want to work on the other. Um
+1:03:37
+yeah great and uh unfortunately uh that is
+1:03:43
+all the time we have today. Uh thank you everyone so much for your questions and we will see you next quarter.

@@ -1,0 +1,6 @@
+Document Type: Berkshire Hathaway Shareholder Letter
+Author: Warren Buffett
+Year: 2007
+Company: Berkshire Hathaway (BRK)
+Purpose: Annual letter explaining business performance, capital allocation, and investing philosophy.
+Tags: shareholder_letter, buffett, intrinsic_value, capital_allocation

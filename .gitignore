@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+.env
+*.env
+__pycache__/
+*.pyc
+.faiss/
+faiss_store/
+faiss_investors/
+.venv/
+venv/
+*.log
+.DS_Store

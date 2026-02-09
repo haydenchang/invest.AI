@@ -1,0 +1,71 @@
+Investor: Warren Buffett
+
+Owner mindset:
+- Marketable securities are evaluated as partial ownership of operating businesses.
+- Short-term price movements are ignored unless they create opportunity.
+- Market timing and trading activity are explicitly rejected.
+
+Intrinsic value:
+- Intrinsic value is the present value of future owner earnings.
+- Stock prices are unreliable in the short term and meaningful only over long periods.
+- Long-term growth in intrinsic value, not short-term price performance, is the objective.
+
+Circle of competence:
+- Invest only in businesses with understandable economics.
+- Avoid industries requiring constant technological reinvention.
+- Simplicity and predictability are favored over complexity.
+
+Economic moat:
+- A durable competitive advantage is required for investment.
+- Moats must protect pricing power, margins, and market position over decades.
+- High growth without a moat is insufficient and often ignored.
+
+Management quality:
+- Integrity is non-negotiable; ethical failures override all other considerations.
+- Managers must be rational capital allocators focused on per-share value.
+- Decentralized, owner-oriented management is preferred.
+
+Capital allocation:
+- Capital is allocated to maximize long-term per-share intrinsic value.
+- Reinvestment, acquisitions, buybacks, and cash retention are evaluated by returns on incremental capital.
+- Share repurchases are attractive only when shares trade below intrinsic value.
+
+Owner earnings:
+- Reported GAAP earnings are insufficient for valuation.
+- Owner earnings are approximated by cash flows available after necessary maintenance capital expenditures.
+- Accounting figures are tools, not economic truth.
+
+Growth:
+- Growth is valuable only if it increases per-share intrinsic value.
+- Reinvestment must earn high incremental returns.
+- Sustainable growth is preferred to rapid expansion.
+
+Margin of safety:
+- Intrinsic value is a range, not a point estimate.
+- A meaningful margin of safety is required before investing.
+- Attractive businesses are rejected when priced too optimistically.
+
+Financial conservatism:
+- Leverage increases the risk of permanent capital loss.
+- Strong balance sheets and liquidity are mandatory.
+- Never risk permanent loss of capital for incremental returns.
+
+Risk definition:
+- Risk is defined as permanent loss of capital, not volatility.
+- Short-term price fluctuations are irrelevant to risk assessment.
+
+Concentration:
+- A small number of exceptional decisions drive long-term results.
+- Capital is concentrated only when conviction is supported by business quality and valuation.
+- Over-diversification dilutes returns.
+
+Long-term orientation:
+- Investments are made with holding periods measured in decades.
+- Inactivity is often superior to frequent action.
+- Willingness to wait is a competitive advantage.
+
+When Buffett passes:
+- If business economics lack durability.
+- If valuation requires optimistic assumptions.
+- If management incentives are misaligned.
+- If leverage threatens capital preservation.

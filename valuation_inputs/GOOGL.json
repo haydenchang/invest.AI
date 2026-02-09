@@ -1,0 +1,36 @@
+{
+  "ticker": "GOOGL",
+  "as_of": "2026-01-02",
+  "currency": "USD",
+  "units": {
+    "price": "USD_per_share",
+    "shares_outstanding": "shares",
+    "cash_and_equivalents": "USD",
+    "total_debt": "USD",
+    "ttm_free_cash_flow": "USD",
+    "ttm_operating_cash_flow": "USD",
+    "ttm_capex": "USD"
+  },
+  "market": {
+    "price": 315.15,
+    "shares_outstanding": 5820000000
+  },
+  "balance_sheet": {
+    "cash_and_equivalents": null,
+    "total_debt": 44200000000
+  },
+  "cash_flow": {
+    "ttm_free_cash_flow": 48000000000,
+    "ttm_operating_cash_flow": 151420000000
+  },
+  "notes": [
+    "Manual refresh. Put latest numbers here.",
+    "FCF should be trailing twelve months if possible."
+  ],
+  "sources": {
+    "price_source": "",
+    "shares_source": "",
+    "cash_debt_source": "",
+    "fcf_source": ""
+  }
+}

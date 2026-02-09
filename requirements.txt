@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+langchain-groq
+python-dotenv
+fastapi
+uvicorn[standard]
+langchain-text-splitters
+pydantic
+unstructured
+openpyxl
+python-docx

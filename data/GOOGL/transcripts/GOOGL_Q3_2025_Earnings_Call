@@ -1,0 +1,865 @@
+Company: Google
+Quarter: Q3 2025
+Document: Earnings Call Transcript
+Section: Prepared Remarks + Q&A
+
+Operator: Welcome, everyone. Thank  you for standing by for the Alphabet   Third Quarter 2025 Earnings Conference Call.
+0:07
+At this time, all participants are  in a listen-only mode. After the   speaker presentations, there will  be a question-and-answer session.
+0:14
+To ask a question during the session, you  will need to press *1 on your telephone. I would now like to hand the  conference over to your speaker today,
+0:21
+Jim Friedland, Head of Investor Relations. Please go ahead.
+0:27
+Jim Friedland, Head of Investor Relations:  Thank you. Good afternoon, everyone,   and welcome to Alphabet's Third  Quarter 2025 Earnings Conference
+0:32
+Call. With us today are Sundar Pichai,  Philipp Schindler, and Anat Ashkenazi. Now, I'll quickly cover the Safe Harbor.
+0:40
+Some of the statements that we make  today regarding our business, operations,   and financial performance may be considered  forward-looking. Such statements are based
+0:48
+on current expectations and assumptions that are  subject to a number of risks and uncertainties.
+0:53
+Actual results could differ materially. Please  refer to our Forms 10-K and 10-Q, including the
+0:59
+risk factors. We undertake no obligation  to update any forward-looking statement. During this call, we will present both GAAP and  non-GAAP financial measures. A reconciliation of
+1:09
+non-GAAP to GAAP measures is included in today's  earnings press release, which is distributed and   available to the public through our Investor  Relations website located at abc.xyz/investor.
+1:22
+Our comments will be on year-over-year  comparisons unless we state otherwise. And now, I'll turn the call over to Sundar.
+1:30
+Sundar Pichai, CEO, Alphabet and  Google: Thank you, Jim. Good afternoon,   everyone, and thanks for joining us. This was a terrific quarter for Alphabet,  driven by double-digit growth across every
+1:39
+major part of our business. We are seeing AI now  driving real business results across the company.
+1:47
+We delivered our first-ever $100  billion dollar quarter. Five years ago,   our quarterly revenue was at $50 billion.  Our revenue number has doubled since then,
+1:56
+and we're firmly in the generative AI era. In parallel, we've built for  the long term and diversified,
+2:03
+with successful businesses in  Cloud, YouTube and Subscriptions. Our momentum is strong, and we're  shipping at speed. As just a few examples:
+2:13
+Our first party models, like Gemini, now  process seven billion tokens per minute,   via direct API use by our customers.
+2:21
+The Gemini App now has over 650 million monthly  active users, and queries increased by 3x from Q2.
+2:30
+Cloud had another great quarter of  accelerating growth with AI revenue   as a key driver. Cloud backlog grew 46%  quarter-over-quarter to $155 billion.
+2:42
+And we crossed 300 million paid subscriptions,  led by growth in Google One and YouTube Premium.
+2:49
+Today, I'll discuss progress in  our full-stack approach to AI,   and then share highlights from  Search, Cloud, YouTube and Waymo.
+2:58
+As a reminder, our full-stack approach spans  AI infrastructure; world-class research,
+3:03
+including models and tooling; and our products  and platforms that bring AI to people everywhere.
+3:09
+First up, AI infrastructure. Our  extensive and reliable infrastructure,
+3:14
+which powers all of Google's products, is the  foundation of our stack and a key differentiator.
+3:20
+We are scaling the most advanced chips in our data  centers, including GPUs from our partner NVIDIA,
+3:26
+as well as our own purpose-built TPUs, and we are  the only company providing a wide range of both.
+3:33
+As we announced yesterday at NVIDIA GTC,   we are now shipping the new A4X Max instances  powered by NVIDIA GB300 to our Cloud customers.
+3:44
+Our highly sought-after TPU portfolio  is led by our seventh generation TPU,
+3:49
+Ironwood, which will be generally  available soon. We're investing in   TPU capacity to meet the tremendous demand  we are seeing from customers and partners,
+3:58
+and we're excited that Anthropic recently  shared plans to access up to one million TPUs.
+4:05
+Next, world-class AI research,  including models and tooling. Our models are world-leading.  Gemini 2.5 Pro, Veo, Genie 3,
+4:13
+and our viral sensation Nano Banana  are among the very best in class. Over 230 million videos have  been generated with Veo 3;
+4:22
+and more than 13 million developers have  built with our generative models. We're   looking forward to the release  of Gemini 3 later this year.
+4:31
+Our research leadership is advancing  next-frontier technologies. Last week,   we announced that our Willow quantum  chip achieved a major breakthrough,
+4:39
+running an algorithm 13,000x faster than  one of the world's best supercomputers.
+4:44
+And the result is verifiable, paving the  way to future practical applications.
+4:50
+Speaking of quantum, let me  congratulate Michel Devoret,   our Chief Scientist for quantum hardware. He  received a Nobel in Physics for early research
+4:58
+he did in the 1980s. Three Nobels awarded to  current Googlers in two years. Incredible!
+5:04
+And third, our products and platforms. We're bringing AI to more people and  developers than anyone else. In July,
+5:12
+we announced that we processed 980 trillion  monthly tokens across all our surfaces. We are now
+5:19
+processing over 1.3 quadrillion monthly tokens,  more than 20x growth in a year. Phenomenal.
+5:26
+This quarter, we took big steps to reimagine  Chrome as a browser powered by AI through deep
+5:32
+integrations with Gemini and AI Mode in Search,  with more agentic capabilities coming soon.
+5:39
+In August, at Made by Google, we  unveiled our Pixel 10 series of   devices. They are the first with our most  powerful chip designed to run on Gemini,
+5:48
+Tensor G5. They are our  best reviewed devices, ever. And last week we launched Android XR,  our new operating system, with Samsung's
+5:58
+Galaxy XR device. It brings new ways to use  headsets and glasses, with Gemini at the core.
+6:06
+Now, turning to highlights from Search. AI is driving an expansionary moment for Search.  As people learn what they can do with our new AI
+6:15
+experiences, they are increasingly coming back  to search more. Search and its AI experiences
+6:20
+are built to highlight the web, sending  billions of clicks to sites every day.
+6:26
+During the Q2 call, we shared that overall  queries and commercial queries continued to grow
+6:31
+year-over-year. This growth rate increased in Q3,  largely driven by our AI investments in Search,
+6:38
+most notably AI Overviews and AI Mode. Let  me dive into the momentum we are seeing.
+6:45
+As we've shared before, AI Overviews drive  meaningful query growth. This effect was
+6:51
+even stronger in Q3 as users continue to learn  that Google can answer more of their questions.
+6:58
+And it's particularly encouraging to see the  effect was more pronounced with younger people.
+7:03
+We are also seeing that AI Mode is resonating  well with users. In the US, we've seen strong and
+7:09
+consistent week-over-week growth in usage since  launch, and queries doubled over the quarter.
+7:15
+Over the last quarter, we rolled out  AI Mode globally across 40 languages   in record time. It now has over  75 million daily active users.
+7:24
+And we shipped over 100 improvements to the  product in Q3 - an incredibly fast pace.
+7:31
+Most importantly, AI Mode is already driving   incremental total query growth for Search.  Philipp will talk more about monetization,
+7:38
+and share how AI is helping people connect  with businesses and shop on Search.
+7:44
+Next, Google Cloud. Our complete enterprise AI product portfolio  is accelerating growth in revenue, operating
+7:52
+margins, and backlog. In Q3, customer  demand strengthened in three ways.
+7:57
+One, we are signing new customers  faster. The number of new GCP   customers increased by nearly 34% year-over-year.
+8:06
+Two, we are signing larger deals.  We have signed more deals over $1   billion through Q3 this year than we  did in the previous two years combined.
+8:16
+Third, we are deepening our relationships.  Over 70% of existing Google Cloud customers
+8:22
+use our AI products, including Banco  BV, Best Buy, and FairPrice Group.
+8:28
+As we scale, we are diversifying revenue. Today,   13 product lines are each at an annual run  rate over $1 billion, and we are improving
+8:38
+operating margin with highly-differentiated  products built with our own technology.
+8:44
+This deep product differentiation  starts with our AI infrastructure.   We have a decade of experience building  AI Accelerators and today offer the widest
+8:52
+array of chips. This leadership is winning  customers like HCA Healthcare, LG AI Research,
+8:59
+and Macquarie Bank, and it's why nine of  the top ten AI labs choose Google Cloud.
+9:06
+We are also the only Cloud provider offering  our own leading generative AI models,
+9:11
+including Gemini, Imagen, Veo, Chirp and  Lyria. Adoption is rapidly accelerating. In Q3,
+9:18
+revenue from products built on our generative  AI models grew more than 200% year-over-year.
+9:26
+Over the past 12 months, nearly 150 Google  Cloud customers each processed approximately
+9:32
+one trillion tokens with our models for a  wide range of applications. For example,
+9:38
+WPP is creating campaigns with  up to 70% efficiency gains.
+9:43
+Swarovski has increased email open rates by 17%  and accelerated campaign localization by 10x.
+9:52
+Earlier this month, we launched Gemini Enterprise,  the new front door for AI in the workplace,
+9:57
+and we are seeing strong adoption for  agents built on this platform. Our packaged
+10:03
+enterprise agents in Gemini Enterprise  are optimized for a variety of domains,   are highly differentiated and  offer significant out-of-box value
+10:12
+to customers. We have already crossed two  million subscribers across 700 companies.
+10:19
+Next, YouTube. In the living room, YouTube  has remained number one in streaming watch   time in the U.S. for more than  two years, according to Nielsen.
+10:29
+Last month marked YouTube's first  time as a live NFL broadcaster.   This exclusive global broadcast, live from  Brazil, drew more than 19 million fans and
+10:39
+set a new record for most concurrent  viewers of a live stream on YouTube.
+10:44
+YouTube Shorts also continues  to perform well. In the US,   Shorts now earn more revenue per watch  hour than traditional in-stream on YouTube.
+10:54
+At our Made on YouTube event, we rolled  out a number of AI-powered features   that are helping creators supercharge  creation and build their businesses.
+11:04
+AI is now streamlining the entire content  creation workflow, from generative video   tools and more efficient editing, to  AI-powered insights that help creators
+11:13
+optimize their channels. We're also using  AI to expand monetization, automatically
+11:19
+identifying products to make their videos more  shoppable. Philipp will discuss in more detail.
+11:26
+And finally, Waymo. Next year, Waymo  aims to open service in London,   and they're working to bring service to Tokyo.  They have also announced expansions to Dallas,
+11:35
+Nashville, Denver and Seattle, and secured  permission to operate fully autonomously at
+11:40
+San Jose and San Francisco airports. Autonomous  testing continues to scale in New York City.
+11:47
+The new Waymo for Business allows enterprises  to offer Waymo as a work travel option.
+11:53
+And we launched Waymo Teens accounts in  Phoenix this summer. We're pleased to   see usage steadily increase, with positive  feedback from teens and their parents alike.
+12:03
+Waymo's growth and momentum are strong and  2026 is shaping up to be an exciting year.
+12:10
+Overall, a milestone quarter. The incredible work  of our teams is driving momentum across the board,
+12:17
+and our leadership in AI positions  us so well for the opportunity ahead. I want to thank all of our partners and our  employees for their hard work and an excellent Q3.
+12:28
+With that, I'll turn it over to Philipp. Philipp Schindler, SVP and CBO, Google:  Thanks, Sundar, and hello, everyone.
+12:34
+I'll quickly cover performance for  Google Services for the quarter,   then structure the rest of my remarks around the
+12:40
+great progress we are delivering across  Search, Ads, YouTube and Partnerships. Google Services revenues were  $87 billion for the quarter,
+12:47
+up 14% year-on-year, driven by accelerated growth   in Search and YouTube, partially offset by  a year-on-year decline in Network revenues.
+12:55
+Adding some further color to our results: The 15% increase in Search and Other was  led by growth across all major verticals,
+13:02
+with the largest contributions  from Retail and Financial Services. YouTube saw similar performance  across verticals. Its 15% growth
+13:09
+in advertising revenues was driven by  direct response, followed by brand. Starting with Search and Other revenues which  delivered over $56 billion in revenue for the
+13:19
+quarter. As Sundar mentioned, AI is  driving an expansionary moment and   transforming how people use Google Search.  Our investments in new AI experiences,
+13:28
+such as AI Overviews and AI Mode, continue  to drive growth in overall queries,   including commercial queries, creating  more opportunities for monetization.
+13:38
+These AI experiences are enhancing how people  connect with businesses and shop on Search.   We recently added shopping capabilities  in AI Mode, which now help people shop
+13:47
+conversationally in Search, and we expanded  try-on capabilities to more clothing items,   now available to anyone in the U.S.
+13:54
+Lastly, we're making it easier for  consumers to benefit from deals through   new loyalty offerings like personalized  annotations on organic results and ads.
+14:03
+Looking at monetization, businesses can  now tap into our most powerful AI search   experiences. Using our most advanced AI  models, we can understand and predict
+14:13
+intent like never before, unlocking entirely  new commercial pathways to provide valuable
+14:18
+new consumer connections and helping  us monetize even more efficiently. Rolled out globally in September,
+14:25
+AI Max in Search is already used by  hundreds of thousands of advertisers,   currently making it the fastest-growing  AI-powered Search Ads product. In Q3 alone,
+14:34
+AI Max unlocked billions of net new queries. By  delivering the most relevant ad across surfaces
+14:40
+and matching advertisers against additional  queries they weren't reaching before, AI Max   helps advertisers discover new customers at the  exact moment they need their product or service.
+14:51
+Kayak, for example, looked to grow conversions  while staying within their ROAS goals. After
+14:56
+turning on AI Max in Search, they grew the  conversion value by 12% in early tests.
+15:02
+We continue to infuse generative AI  capabilities at every step of the   marketing process. We rolled out Imagen4  in Asset Studio and Product Studio,
+15:10
+helping businesses produce more and better  creatives. On the measurement front,   we enriched the model supporting Meridian,  our Marketing Mix Model, with additional
+15:19
+variables. And more granular reporting  in PMax is making bidding more effective.
+15:25
+Financial Services company SoFi has been  using PMax to meet its ambitious growth   targets and helped drive a 39% improvement  in its conversion volume year-over-year.
+15:36
+Moving to YouTube, where we  saw accelerated revenue growth. Our recommendation systems are  driving robust watch time growth
+15:42
+in our key monetization areas like Shorts and  Living Room. As we leverage Gemini models,
+15:47
+we are seeing further discovery improvement. On direct response, we're excited about  the growth in revenue we're seeing,
+15:54
+especially from small and medium  advertisers adopting Demand Gen. We also improved performance on Demand  Gen, with over 100 launches helping to
+16:02
+increase conversion value by more than  40% for advertisers using target-based   bidding on YouTube. The Retail vertical  continues to lead our growth on YouTube,
+16:11
+with Demand Gen helping us further  monetize shopping-related categories. Looking at the Living Room, our long-term bet,
+16:18
+more advertisers are adopting  interactive, direct response ads,   leading to an annual revenue run rate  exceeding $1 billion globally for this format.
+16:27
+For our viewers, we continue to give fans  greater access across sports, while tapping   into the best of YouTube's product innovation  and creator-led content. Sundar mentioned that we
+16:37
+expanded our NFL partnership with our first-ever  exclusive, global broadcast of an NFL game.
+16:42
+Brands loved the opportunity, and we sold all  our ad inventory within a couple of weeks.
+16:48
+Looking at creators, a significant  force behind the thriving YouTube   creator economy is the collaboration  between creators and brands. Tools
+16:56
+like direct linking to deals websites  in Shorts and swappable brand segments   in long-form will soon help creators show  how they deliver great value for brands.
+17:05
+Thanks to a collaboration with Dude Perfect,  Comcast’s Xfinity drove an 8% search lift,
+17:10
+beating other Xfinity ads' recall lift  on Shorts by 34%. At the same time it
+17:16
+decreased the cost per lifted user by 50%  when compared to the next most efficient ad.
+17:23
+We continue to invest in AI-powered features that  are helping creators supercharge creation and   build their businesses. With Veo3 integration  and Speech to Song, creators go from idea to
+17:32
+iteration quicker and new channel insights  help them better understand performance.
+17:38
+Ending on YouTube with our Subscriptions  products, we're also seeing momentum   with strong growth in offerings such as  YouTube Music & Premium and YouTube TV.
+17:47
+We're also applying Gemini internally to  help us serve customers with increased speed,   intelligence, and efficiency. Our Sales teams use
+17:54
+Gemini enriched with Ads knowledge  to streamline customer interactions.   This increased productivity by over 10%, led  to hundreds of millions in incremental revenue,
+18:03
+and frees up sellers to engage with more  customers at a deeper, more strategic level.
+18:08
+In our Customer Support division, Gemini-powered   solutions have managed over 40 million  customer sessions so far this year and
+18:15
+resolved hundreds of thousands of customer  inquiries. And we're just getting started.
+18:20
+As always, I'll wrap with the progress we're  seeing across Partnerships where our customers   tap into the strength and breadth of Google's  products to accelerate their transformation.
+18:29
+Revolut, the global financial services  company, leverages Google Cloud's Vertex   AI platform and Gemini models to help power  its advanced customer service chatbot,
+18:39
+develop new hyper-personalized financial  products and offer predictive insights.   Revolut is also increasing its presence on  YouTube, adopting Veo 3 for personalized
+18:49
+creatives, making Google a key ads partner for  delivering growth and launching new markets.
+18:54
+In closing, I'd like to thank Googlers  everywhere for their contributions to our   success and, as always, to our customers  and partners for their continued trust.
+19:03
+And, of course, a huge thanks to all of  you as we celebrate 25 Years of Google Ads.
+19:08
+Anat, over to you! Anat Ashkenazi, SVP and CFO, Alphabet  and Google: Thank you, Philipp. My comments will focus on  year-over-year comparisons
+19:15
+for the third quarter, unless I state otherwise. I will start with results at the Alphabet  level, and will then cover our segment
+19:23
+results. I'll end with some commentary on  our outlook for the fourth quarter of 2025.
+19:29
+We had an outstanding quarter in Q3continuing the  strong momentum we've had throughout the year,
+19:35
+delivering double-digit revenue growth  across Search and YouTube advertising;   Subscriptions, Platforms and  Devices; and Google Cloud.
+19:44
+Consolidated revenue reached $102.3 billion,   a 16% year-over-year increase,  or 15% in constant currency.
+19:54
+Total Cost of Revenue was $41.4 billion,  up 13%. TAC was $14.9 billion, up 8%.
+20:04
+Other Cost of Revenues was $26.5 billion,   up 16%, with the increase primarily  driven by content acquisition costs,
+20:14
+largely for YouTube, followed by depreciation, and  other technical infrastructure operations costs.
+20:21
+Total operating expenses increased 28% to  $29.7 billion. R&D expenses increased by 22%,
+20:30
+driven by compensation and depreciation  expenses related to our AI efforts.
+20:35
+Sales and Marketing expenses were flat. And G&A expenses increased meaningfully,  primarily due to the $3.5 billion charge
+20:44
+related to the European Commission fine  mentioned in the earnings press release. Operating income increased 9% this quarter  to $31.2 billion, and operating margin was
+20:55
+30.5%.Excluding the EC fine, operating income  increased 22%, and operating margin was 33.9%.
+21:06
+Operating margin benefited from strong revenue  growth and continued efficiencies in our   expense base, offset by the legal charge and a  significant increase in depreciation expense.
+21:17
+Other income and expenses was $12.8 billion,   primarily due to unrealized gains in our  non-marketable equity securities portfolio.
+21:26
+Net income increased 33% to $35 billion, and  earnings per share increased 35% to $2.87.
+21:37
+We generated free cash flow  of $24.5 billion in the third   quarter and $73.6 billion  for the trailing 12 months.
+21:46
+Free cash flow in Q3 benefited from  strong operating cash flow and recent   tax changes regarding the timing of  when research and development costs
+21:55
+are expensed and assets are depreciated.  This was partially offset by higher CapEx.
+22:02
+We ended the quarter with $98.5 billion  in cash and marketable securities.
+22:08
+Turning to segment results. Google Services  revenues increased 14% to $87.1 billion,
+22:16
+reflecting strength in Google Search,  YouTube advertising, and Subscriptions.
+22:21
+Google Search and Other advertising  revenues increased by 15% to $56.6
+22:27
+billion, representing another robust quarter  with continued growth across all major verticals,
+22:34
+with the largest contributions  from Retail and Financial Services.
+22:39
+YouTube advertising revenues  increased 15% to $10.3 billion,
+22:44
+driven by direct response  advertising, followed by brand. Network advertising revenues  of $7.4 billion were down 3%.
+22:54
+Subscriptions, Platforms and Devices revenues  increased 21% this quarter to $12.9 billion,
+23:01
+driven by very strong growth in both  YouTube and Google One subscriptions.
+23:07
+Google Services operating income  increased 9% to $33.5 billion.
+23:13
+Operating margin declined year-over-year  to 38.5%, as healthy revenue growth and
+23:19
+continued efficiencies in our expense base  were offset by the impact of the EC fine,
+23:24
+which was fully reflected in  the Google Services segment. Turning to the Google Cloud segment, which  again delivered very strong results this
+23:32
+quarter as Cloud continued to benefit  from our enterprise AI optimized stack,
+23:37
+including our own custom TPUs and  our industry-leading AI models.
+23:43
+Cloud revenue increased by 34% to  $15.2 billion in the third quarter,
+23:49
+driven by strong performance in GCP,  which continued to grow at a rate that   was much higher than Cloud's  overall revenue growth rate.
+23:57
+GCP's growth was driven by enterprise AI  products, which are generating billions   in quarterly revenue.We had strong growth in  enterprise AI Infrastructure and enterprise AI
+24:08
+solutions, which benefited from demand for our  industry-leading models, including Gemini 2.5.
+24:16
+Core GCP was also a meaningful  contributor to growth. And we had double-digit growth in Workspace,
+24:22
+which was driven by an increase in average  revenue per seat and the number of seats.
+24:29
+Cloud operating income increased by  85% to $3.6 billion, and operating
+24:35
+margin increased from 17.1% in the third  quarter last year to 23.7% this quarter.
+24:43
+The expansion in Cloud operating margin was  driven by strong revenue performance and continued
+24:48
+efficiencies in our expense base, partially offset  by higher technical infrastructure usage costs,
+24:55
+which includes depreciation expense and  other operations costs, such as energy.
+25:00
+Google Cloud's backlog increased 46%  sequentially and 82% year-over-year,
+25:06
+reaching $155 billion at the  end of the third quarter. The   increase was driven primarily by  strong demand for enterprise AI.
+25:16
+As Sundar mentioned earlier, Cloud has  signed more billion-dollar deals in the   first nine months of 2025 than  in the past two years combined.
+25:26
+In Other Bets, revenues were $344 million,   and operating loss was $1.4  billion in the third quarter.
+25:34
+Within Other Bets, we continue to allocate  more resources to businesses like Waymo,   where we see opportunities  to create substantial value.
+25:43
+With respect to CapEx in the third  quarter, our CapEx was $24 billion.
+25:48
+The vast majority of our CapEx was invested in  technical infrastructure, with approximately
+25:53
+60% of that investment in servers and 40%  in data center and networking equipment.
+26:00
+In Q3, we returned capital to shareholders through   repurchases of stock of $11.5 billion  and dividend payments of $2.5 billion.
+26:12
+Turning to our outlook, I would  like to provide some commentary   on factors that will impact our business  performance in the fourth quarter of 2025,
+26:19
+as well as an updated outlook  for CapEx for the year. First, in terms of revenues, we're pleased  with the overall momentum of our business.
+26:27
+At the current spot rates, we could see an  FX tailwind to our revenues in Q4. However,
+26:33
+the volatility in exchange rates could  affect the impact of FX on Q4 revenues.
+26:38
+As for our segments, in Google Services,   year-over-year comparisons in Advertising  will be negatively impacted by the strong
+26:45
+spend on U.S. elections in the fourth  quarter of 2024, particularly on YouTube.
+26:52
+In Cloud, demand for our products  remains high as evidenced by the   accelerated revenue growth and the $49 billion  sequential increase in Cloud backlog in Q3.
+27:04
+In GCP, we see strong demand for enterprise  AI Infrastructure, including TPUs and GPUs,
+27:11
+Enterprise AI Solutions, driven by demand  for Gemini 2.5 and our other AI models,
+27:18
+and core GCP infrastructure and other services,  such as Cybersecurity and Data Analytics.
+27:24
+As I've mentioned on previous earnings calls,  while we have been working hard to increase   capacity and have improved the pace of server  deployments and data center construction,
+27:34
+we still expect to remain in a tight  demand/supply environment in Q4 and 2026.
+27:41
+Moving to investments. We're continuing to  invest aggressively due to the demand we're   experiencing from Cloud customers as well as the  growth opportunities we see across the company.
+27:51
+We now expect CapEx to be in the range  of $91 billion to $93 billion in 2025,
+27:59
+up from our previous estimate  of $85 billion, keeping in mind   that the timing of cash payments can cause  variability in the reported CapEx number.
+28:09
+Looking out to 2026, we expect  a significant increase in CapEx   and will provide more detail on  our fourth quarter earnings call.
+28:18
+In terms of expenses, first, as I've mentioned on  previous earnings calls, the significant increase
+28:24
+in our investments in technical infrastructure  will continue to put pressure on the P&L in the
+28:29
+form of higher depreciation expenses and related  data center operations costs, such as energy.
+28:36
+In the third quarter, depreciation increased  $1.6 billion year-on-year to $5.6 billion,
+28:43
+reflecting a growth rate of 41%.  Given the overall increase in CapEx   investments, we expect the growth rate in  depreciation to accelerate slightly in Q4.
+28:54
+Second, we expect sales and marketing  expenses to be more heavily weighted to   the end of the year, in part to support  product launches and the holiday season.
+29:03
+Q3 was a strong quarter and we're excited  with the adoption of our AI products,
+29:08
+helped by a rapid pace of innovation  and great execution by our teams.   This translated into strong momentum  in Search; YouTube Ads; Subscriptions,
+29:17
+Platforms and Devices; and Cloud, resulting  in our first $100 billion-plus quarter.
+29:25
+Now, Sundar, Philipp, and I  will now take your questions. Operator: Thank you. As a reminder,  to ask a question, you will need to
+29:33
+press *1 on your telephone. To  prevent any background noise,   we ask that you please mute your line  once your question has been stated.
+29:40
+Our first question comes from Brian Nowak  with Morgan Stanley. Your line is now open.
+29:46
+Brian Nowak (Morgan Stanley): Great.  Thanks for taking my questions, everyone. The first one, maybe for Philipp or  Sundar, it's on agentic e-commerce
+29:53
+and agentic travel. There's a lot  of external Wall Street discussion   about agentic e-commerce potentially  monetizing at a lower rate than Search.
+30:02
+So the question is: What factors are you most  focused on to sort of ensure a smooth transition
+30:08
+for your Search business and for your advertisers  as you move over to a more agentic world?
+30:14
+And the second one, Sundar, is on Waymo. How  far are we from an integration of Waymo into
+30:20
+more of the core Gemini capabilities and the  users on the platform taking your user data,;
+30:28
+where I'm going, what hotel I'm staying  at, what airport I'm staying at,   and integrate that into Waymo, so you can  actually have users use their profiles to
+30:35
+pre-schedule Waymos? How far off  is that? What do we have to do? Philipp Schindler, SVP and CBO,  Google: Hello, Brian. Great question.
+30:42
+This is all early, but we see agentic  experiences really as additive to the   way people seek information. It helps  us answer people's tough questions.
+30:52
+It helps people get stuff done, and it helps  businesses in the process. And we're working on   multiple agentic experiences across key verticals,  such as Travel, Commerce, Shopping, and so on.
+31:03
+And we're paying a lot of attention to creating a  seamless user experience but also to the fact that
+31:08
+we need to integrate different partner ecosystems  in a way that it creates value for them.
+31:13
+By the way, we're also working closely  with a lot of our partners on the other   side through our Cloud services to  improve their own agentic experiences.
+31:21
+So maybe we go a little deeper on the shopping  side where we actually use AI already,
+31:27
+very actively, to improve the shopping experience. As you know, we launched a more visual experience  on AI Mode. That gives people a much more
+31:34
+intuitive, conversational way to shop. You can  simply describe what you're looking for now,   like the way you talk to a friend, and it  will show you the visual shopping results.
+31:43
+And then we think about building an agentic  shopping future, and it has to be one, again,   that benefits both users and merchants here and  you know that AI Mode also introduced new agentic
+31:54
+checkout, which will let shoppers use like agentic  AI to buy products from merchant sites and so on.
+32:00
+We have a partnership with Paypal to  help merchants build agentic commerce   experiences. We have new open protocols for  agent-to-agent transactions and so on and so on.
+32:10
+Sundar Pichai, CEO, Alphabet and  Google: And, Brian, on Waymo,   great question. I was reflecting,  I think, on the exact same topic.
+32:18
+I'm scheduled to meet with the team to  do a review on it in a few weeks out.
+32:23
+It is an exciting time.  Waymo clearly is scaling up,   particularly in 2026. And I think  the possibility, as you said, of
+32:33
+Gemini, particularly with the multimodal  experience, as well as services like YouTube,
+32:39
+I think there's a real opportunity to make  the in-car experience dramatically better.
+32:45
+Definitely something we are excited about, and  you'll see newer experiences in 2026 for sure.
+32:51
+Brian Nowak (Morgan Stanley):  Great, thank you both. Operator: Our next question comes from Doug  Anmuth with JP Morgan. Your line is now open.
+33:03
+Doug Anmuth (JP Morgan): Thanks  for taking the questions. Philipp, maybe you can just talk more about some  of those drivers of the core Search strength.
+33:10
+I guess, in particular, when you think about  AI Overviews and AI Mode, we know that query
+33:15
+growth is accelerating, but can you help us  understand from there, kind of what happens in   terms of clicks per query and conversion rates  and pricing in these AI-driven Search formats?
+33:27
+And then, Anat, can you talk about where you see   opportunities in the core cost space  as you look to make room to absorb the
+33:36
+rapid growth in infrastructure and  depreciation going forward? Thanks.
+33:43
+Philipp Schindler, SVP and CBO, Google: So, let  me give you a bit of vertical color first. In Q3,   Search and Other revenues, again, delivered growth  across all major verticals, as we said. It was
+33:53
+from Retail and Financial Services. Healthcare  was also the contributor to the growth here.
+33:59
+Our new AI experiences, you mentioned them, AI  Overviews, AI Mode, continue to drive growth
+34:04
+in overall queries, including commercial  queries, really creating more opportunities   for monetization. AI Overviews are scaling  up and are working for our entire user base.
+34:14
+We're now scaled to over two billion  users here, and we're continuing to   expand ads in AI Overviews in English to more  countries across desktop, mobile, and so on.
+34:24
+And as I've shared before for AI Overviews,  even at our current baseline of ads,
+34:30
+below and within the AI response, overall, we see  the monetization at approximately the same rate.
+34:35
+So over time, we're excited about the  opportunity of richer experiences in AI   Mode and AI Overviews to basically open up the  opportunity for also much richer placements.
+34:47
+I think as I've said on a prior call,  we manage the business to drive great   outcomes for our users and an attractive ROI  for our advertisers. We don't really manage
+34:56
+to paid clicks and CPC targets,  but as you will see in the 10-Q,
+35:02
+paid clicks were up 7% year-on-year,  and CPCs were up 7% year-on-year.
+35:08
+Anat Ashkenazi, SVP and CFO,  Alphabet and Google: Doug,   and to your question around where else can we see  more opportunity for efficiency and productivity,
+35:14
+and I think you've heard me say before,  this is not a one-time type of effort,   but rather an ongoing way in  which we manage the business.
+35:22
+And the key here is that the more we drive  productivity across our business, the more we can
+35:28
+invest in the business for growth, and obviously,  continue to drive improvement in the P&L.
+35:33
+Some of the areas are things that you've heard  us talk about in the past such as moderating the   pace of headcount growth, optimizing real estate  footprint, but also, as we invest more and more
+35:45
+in our technical infrastructure, ensuring  that we are optimizing that build-out and
+35:50
+the overall technical infrastructure we have. You  know that a lot of the data centers, for example,   we build ourselves, so they're optimized, and we  make sure we do them in the most efficient way.
+36:02
+Sundar mentioned on one of the previous calls  the productivity associated with leveraging AI
+36:08
+for Google. So there's the example, the percent of  code, now nearly half of all code generated by AI,
+36:15
+that's the way for us to leverage AI to drive  further productivity across the business.
+36:20
+And obviously, we always look at making sure  that when we provide services or products that
+36:25
+we get the right economics and the right value for  what we provide. So one good example is Shorts,
+36:31
+which has a lower revenue share than in-stream,  it helps to improve some of our gross margins.
+36:38
+So, this is an effort we have ongoing.  I've mentioned in the past that we have
+36:43
+a headwind with depreciation, obviously,  increasing alongside our CapEx increase.   So we have efforts across the organization  to ensure we run the business in the most
+36:53
+disciplined and productive way, while  continuing to invest for future growth. Doug Anmuth (JP Morgan): Thank you both.
+37:00
+Operator: Our next question  comes from Eric Sheridan   with Goldman Sachs. Your line is now open.
+37:07
+Eric Sheridan (Goldman Sachs): Thank you so much  for taking the questions. Maybe two, if I could. Sundar, when you think about your custom  silicon efforts across the organization,
+37:15
+can you reflect a little bit about the opportunity  set you see with each passing generation of custom
+37:21
+silicon, both in terms of driving operating  efficiencies inside the organization and   potentially increased monetization efforts  around those outside of the organization?
+37:32
+Second question would be for Philipp. Obviously,  we can see the YouTube Advertising revenue number
+37:38
+in the reported results. Can you reflect  a little bit about the scaling of the   subscription side of YouTube offerings and  how the two parts together maybe represent
+37:48
+an interesting framework in thinking  about the monetization side of YouTube   increasingly being a mix of both  Ads and Subscriptions? Thank you.
+37:58
+Sundar Pichai, CEO, Alphabet and Google: Eric,  overall, I would say we are seeing substantial   demand for our AI infrastructure products,  including TPU-based and GPU-based solutions. It
+38:11
+is one of the key drivers of our growth over the  past year, and I think on a going-forward basis,
+38:17
+I think we continue to see very strong  demand, and we are investing to meet that.
+38:24
+I do think a big part of what  differentiates Google Cloud,
+38:29
+effectively, we have taken a deep full-stack  approach to AI, so we are -- and that really
+38:37
+plays out. We are the only hyperscaler who is  really building offerings on our own models.
+38:45
+And we are also highly differentiated on  our own technology. So to your question,
+38:51
+I think that does give us the opportunity  to continue driving growth in operating
+38:58
+margins in Cloud, as we have done in the past. And also, I think from a revenue sets,  the infrastructure portion of our business
+39:08
+to be a growth driver looking ahead as well. Philipp Schindler, SVP and CBO, Google: And to the  second part of your question, look, just taking a
+39:14
+quick step back, you know we often describe  YouTube's business as a flywheel. Obviously,   it first all starts with the creators, and we  have significantly invested here to be the place
+39:23
+that YouTube creators really call their home.  That's a big piece of it, the number one piece.
+39:28
+Viewers, of course. YouTube has billions  of monthly logged in users, and every day,   people watch billions of hours of  video. And we talked about how our
+39:35
+recommendation systems are driving robust  watch time growth, and so on and so on. So, on the monetization side, YouTube's  business is really powered, I would say,
+39:44
+let's call it a twin engine monetization strategy,   combining its advertising business  and its growing subscription services.
+39:52
+Both YouTube Ads and Subscriptions saw  strong growth this quarter. And so looking   at YouTube Music & Premium, users are on  average delivering more value to creators,
+40:02
+to music, media partners, and YouTube  itself than even ad-supported users do.
+40:07
+So, in other words, on average, a YouTube Music  & Premium subscriber generates a meaningful,   high-gross profit than they were as simply  an ad-supported users. And fans come from all
+40:16
+over the world, and they send this engagement  through Ads and Subscription, which generates   YouTube's revenues, and funds, is what I started  with, these creators here, and this drives more
+40:26
+viewership and engagement and so on. And that's  the flywheel.And so our priority continues,   like this growth cycle, we're happy with  this twin-engine monetization strategy.
+40:39
+Operator:   Our next question comes from Mark Shmulik  with Bernstein. Your line is now open.
+40:45
+Mark Shmulik (Bernstein): Yes.  Thanks for taking the questions. Sundar, with the strong adoption of Gemini  AI Mode and Overviews across the user base,
+40:53
+are there any meaningful differences to  call out kind of around the behavior and   depth of engagement for those users  across the entire Google ecosystem?
+41:02
+And then, Philipp, I know we kind of ask  this most quarters, but I'm curious with   some of the adoption you've seen around  AI Overviews and Mode, how do you see the
+41:11
+economics of Search evolving with the higher  commercial and total query volume and how it
+41:16
+kind of compares against the incremental  cost to deliver these results. Thank you.
+41:22
+Sundar Pichai, CEO, Alphabet and  Google: Mark, look, I think obviously,   AI Overviews are a natural part of the Google  experience, and so engagement is very high.
+41:31
+I would say AI Mode, you have varied cohorts.  There are people who are casual users who are
+41:39
+checking it out. And then, there's a core group  which really likes AI Mode and is passionate
+41:44
+about it, and so you see the early adopters.  The product is resonating very strongly,
+41:50
+and they are seeking it out. So, I think that's  how I would highlight the difference. With Gemini,
+41:55
+again, sort of engaged user base who  are seeking out the product and so on.
+42:02
+But across the board, I think the trajectory  has been we are definitely seeing in each of
+42:09
+those use cases a set of early adopters, and  then more people coming in, and the people who   are using it continue to use it more over  time and report high user satisfaction.
+42:18
+So I would say the underlying product metrics  now are pretty encouraging to see as well.
+42:26
+Philipp Schindler, SVP and CBO, Google: Look,  and to the second part of your question,   I think we covered before. Sundar covered the  query development. And as I've just said before,
+42:34
+for the AI Overviews, even at our current baseline  of ads, whether above, below, and within the AI
+42:40
+response, overall, we see the monetization  at approximately the same rate, and this is   a great baseline for further innovation. We talked  about this. We're excited about where this can go.
+42:51
+And on the AI Mode side, we're testing ads in  AI Mode, and we'll continue to test and learn
+42:56
+before we expand this any further. So this in  combination with what we mentioned about the   commercial query overall development,  I think we're in a good place here.
+43:07
+You could also argue that on queries that  historically have not been well-monetized,   we think there's a potential  opportunity here where you can
+43:14
+obviously imagine that we can build  this out with smart AI integration. Operator: Our next question  comes from Michael Nathanson
+43:23
+with MoffettNathanson. Your line is now open. Michael Nathanson (MoffettNathanson): Thanks.  I have two; one for Philipp and one for Anat.
+43:30
+Philipp, it's clear that when people use  AI Mode, the query length is much longer.
+43:37
+Can you talk about how that longer length may  be impacting your ability to drive ROAS and
+43:42
+what you're seeing in terms of some of the  early benefits of maybe longer query length? And then, Anat, you came to Alphabet from a  pharmaceutical company. You've been there more
+43:52
+than a year. Can you talk a bit about how  you're working to look at ROIC internally,
+43:58
+and what early signs are you seeing that  gives you confidence that the spending is   really driving better returns longer term? Thanks.
+44:06
+Philipp Schindler, SVP and CBO,  Google: Look, as Sundar shared,   AI Mode has over 75 million daily active users  and in the U.S. we see strong and consistent
+44:12
+week-over-week growth in usage since launch,  and the queries doubled over the quarter.
+44:18
+And as I also mentioned, we're testing ads in AI  Mode. We'll continue to test before we expand any
+44:24
+further. It's really too early to tell and  go into any of the details of that testing.
+44:30
+Anat Ashkenazi, SVP and CFO, Alphabet and Google:  Yes, and the question related to ROIC and how we   look at just overall our business and where  do we see early signs that are encouraging.
+44:40
+So first, I would say it's not just early signs,   because we're seeing returns, obviously,  in the Cloud business. You've heard us talk
+44:45
+about the fact that we already are generating  billions of dollars from AI in the quarter.
+44:51
+But then across the board, we have a rigorous  framework and approach by which we evaluate
+44:57
+these long-term investments that  are meant to do two things. One   is to ensure we build a resilient  growth profile for the company,
+45:06
+but also that we meet the demand of the customers  that we have here in the near and mid-term.
+45:12
+So we look at it across the business. We  evaluate the potential return for each
+45:17
+one of them, whether it's in Cloud, and  I think that's more visible, obviously,
+45:23
+externally given that you see the revenue  generated and the fact that we're unable   to meet at this point customer demand.  We have more demand than we have supply.
+45:32
+In our Ads business, you see the fact  that we're investing to transform Search,
+45:37
+as you heard from Philipp  and Sundar with AIO and AI   Mode. So we're excited to see how the  investments are helping advertisers as well.
+45:49
+YouTube where it is helping power  recommendations. So when we make a
+45:55
+decision on investment in the long-term,  we go through a very rigorous process of   assessing what the return could be and over  what timeframe we will see that return to give
+46:05
+us the high level of confidence to then invest  and make those investments for the long-term. So it's a very rigorous approach.
+46:14
+Michael Nathanson (MoffettNathanson): Thanks. Operator: Our next question comes from Ross  Sandler with Barclays. Your line is now open.
+46:23
+Ross Sandler (Barclays): Great. About 20%  of Google's Search queries are commercial
+46:29
+historically, and you talked a bunch on this call  about how AI Overviews are kind of expanding the
+46:36
+breadth of queries. Could you talk about  how new products on the monetization side,
+46:42
+like AI Max, are potentially increasing  the percent of commercial queries?
+46:49
+Philipp Schindler, SVP and CBO, Google: So, look,  AI Max -- and I mentioned this in my call before   -- improves the ability for advertisers to target  a wider range of queries. Separately, there is the
+46:59
+question of whether queries actually increase with  AI Mode; and Sundar actually talked about it and
+47:06
+mentioned the opportunity that he sees here. So I  think it's important to separate those two things. And I personally also see, this is what I just  said in my last remark, that I think over time,
+47:15
+there's an opportunity to actually take, let's  say, queries that are not fully commercial but
+47:20
+could have an adjacent commercial relationship,  to basically expand this into more attractive
+47:26
+ads offerings, while creating a really  interesting user experience at the same time.
+47:32
+Sundar Pichai, CEO, Alphabet and Google: The  only thing I would add is, just stepping back   broadly, I think AI Overviews and AI Mode are  dramatically improving Search. We can see it in
+47:45
+user satisfaction, user quality, all our metrics.  And they're universal in nature. They apply across
+47:51
+the universality of human needs. So I  think we are seeing it in breadth. And so,
+47:57
+naturally over time, that'll apply  to commercial categories as well.
+48:03
+Operator: Our next question comes from Ken  Gawrelski with Wells Fargo. Your line is now open.
+48:11
+Ken Gawrelski (Wells Fargo): Thank  you very much. Two questions, please. First, it appears more and more clear that all the  new modes at Google, with Gemini, AI Overviews,
+48:24
+AI Mode, even ChatGPT, is growing the addressable  market for engagement in search-like behavior.
+48:32
+Could you talk about what gives you confidence  that it will also grow the addressable market for
+48:39
+marketing activity and overall revenue associated  with that behavior? That's question one.
+48:44
+Question two is just more about, as  you think about AI Mode, AI Overviews,
+48:50
+and traditional Google Search, how do you  think, do you see a world in 12 to 24 months,
+48:58
+those all co-exist, and does  the user eventually pick what
+49:06
+mode they want? Does the algorithm pick  the mode? Can you talk a little bit about   how you think that will progress over the  next 12 to 24 months? Thank you very much.
+49:15
+Sundar Pichai, CEO, Alphabet  and Google: Ken, thanks. Look, I think it's a dynamic moment, and I think
+49:22
+we are meeting people in the moment  with what they are trying to do.
+49:28
+Obviously, Search is evolving, and  between AI Overviews and AI Mode,
+49:34
+I think we are able to kind of give that  range of experience for people in this moment.
+49:42
+Over time, you can expect us to make the  experiences simpler in a way that -- just
+49:50
+like we did universal search many, many  years ago, we may have done text search,   image search, video search, et cetera, and  then we brought it together as universal
+49:59
+search.So you will see evolutions like that,  but I think we want to be sensitive to making
+50:05
+sure that we are meeting the users in  terms of what they are looking for.
+50:11
+I think Gemini allows us to build a more  personal, proactive, powerful AI assistant
+50:17
+for that moment, and I think having  the two surfaces, Search and Gemini,   allows us to really serve users across  the breadth of their needs.But over time,
+50:27
+we will thoughtfully look for opportunities  to make the experience better for users.
+50:33
+And to the first part, I would broadly  say, I do think we have been consistently
+50:41
+saying for a while now this is an expansionary  moment, and we are seeing people engage more,
+50:49
+and I think when they do that, naturally,  a portion of that information for users,
+50:54
+those journeys are commercial in nature. So I  would expect that to play out over time as well.
+51:01
+Operator: Our last question comes from  Justin Post with BAML. Your line is now open.
+51:10
+Justin Post (BAML): Great. Just a couple. Sundar, I think you mentioned Gemini 3 is coming.   Maybe you could comment on the pace  of innovation in frontier models.
+51:18
+Is there still just a tremendous amount  of innovation, or is it slowing at all? And then, you mentioned a number of large  deals signed in the last nine months for Cloud,
+51:27
+which is great. Any changes in the  economics of these deals, as far as
+51:33
+long-term profitability? Anything  we should be aware of? Thank you. Sundar Pichai, CEO, Alphabet  and Google: Thanks, Justin.
+51:39
+The first, on the pace of frontier  model research and development. Look,
+51:46
+I think two things are both simultaneously  true. I'm incredibly impressed by the pace
+51:51
+at which the teams are executing and the  pace at which we are improving these models.
+51:58
+But it also is true at the same time  that each of the prior models you're   trying to get better over is now  getting more and more capable.
+52:04
+So I think both the pace is increasing, but  sometimes we are taking the time to put out a
+52:12
+notably improved model. So I think  that may take slightly longer.
+52:18
+But I do think the underlying  pace is phenomenal to see,
+52:23
+and I'm excited about our Gemini  3.0 release later this year. On Cloud, I would point out as a sign of the  momentum, I think the number of deals greater
+52:37
+than $1 billion that we signed in the first  three quarters of this year are greater than
+52:42
+the two years prior. So we are definitely seeing  strong momentum and we are executing at pace.
+52:50
+And in terms of long-term economics, I would say  that, again, us being a full-stack AI player,
+53:00
+and the fact that we are developing highly  differentiated products on our own technology
+53:07
+I think will help us drive a good trajectory  here, as you have seen over the past few years.
+53:15
+Justin Post (BAML): Thank you. Operator: Thank you, and that concludes  our question-and-answer session for today.
+53:22
+I'd like to turn the conference back over  to Jim Friedland for any further remarks. Jim Friedland, Head of Investor Relations: Thanks,  everyone, for joining us today. We look forward to
+53:30
+speaking with you again on our Fourth Quarter  2025 call. Thank you, and have a good evening.
+53:36
+Operator: Thank you, everyone. This concludes   today's conference call. Thank you for  participating. You may now disconnect.
+
