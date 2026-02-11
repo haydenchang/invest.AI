@@ -17,3 +17,5 @@ faiss_investors/
 venv/
 *.log
 .DS_Store
+.env
+
